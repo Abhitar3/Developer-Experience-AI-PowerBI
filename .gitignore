@@ -1,0 +1,7 @@
+# Power BI temporary/cache files
+*.pbitmp
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
